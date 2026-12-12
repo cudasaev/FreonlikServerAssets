@@ -3,7 +3,9 @@
 
 Данный сервер был активен зимой 2021 года и проработал месяц, после чего был закрыт на **событии**.
 
-Так же после закрытия пошло продолжение в виде сервера **SiimpAlone** (ссылка на репозитория: [клик](https://github.com/MezaMC/SiimpAssets).) И ссылка на сервер Discord: [клик](https://discord.gg/uaqdaMpz3B).
+Так же после закрытия пошло продолжение в виде сервера **SiimpAlone** 
+Репозиторий: [клик](https://github.com/MezaMC/SiimpAssets).
+Discord сервер: [клик](https://discord.gg/uaqdaMpz3B).
 
 - Создатель сервера: **Freonlik**
 
