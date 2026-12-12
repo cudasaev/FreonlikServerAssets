@@ -7,6 +7,8 @@
 - ``Репозиторий SiimpAlone``: [ссылка](https://github.com/MezaMC/SiimpAssets).
 - ``Discord сервер SiimpAlone``: [ссылка](https://discord.gg/uaqdaMpz3B).
 
+
+
 - Создатель сервера: **Freonlik**
 
 Discord сервер Freonlik: [ссылка](https://discord.gg/PtHhCv7H2w)
